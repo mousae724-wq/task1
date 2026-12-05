@@ -1,0 +1,9 @@
+body { background: #e8f5f1; font-family: 'Segoe UI', Tahoma, sans-serif; }
+.main-card { max-width: 800px; margin: 30px auto; background: #fff; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); overflow: hidden; }
+.header { background: linear-gradient(135deg, #00b894, #00cec9); color: #fff; padding: 25px; text-align: center; }
+.header h1 { font-size: 26px; font-weight: bold; margin: 0; }
+.header p { opacity: .9; margin: 5px 0 0; }
+.form-section { padding: 20px; }
+.btn-calc { background: #00b894; color: #fff; border: none; padding: 12px; font-size: 18px; }
+.btn-calc:hover { background: #019874; color: #fff; }
+.result-box { background: #e6fffa; border: 1px solid #81ecec; border-radius: 10px; padding: 15px; }
